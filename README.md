@@ -1,2 +1,2 @@
-# Python-Problem-Solving
-Practice Problems and Logic Building in Python
+OOP Concept Building in C++
+Practice Problems and Logic Building using object oriented programming
